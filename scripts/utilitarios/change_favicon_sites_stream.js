@@ -19,14 +19,15 @@
   'use strict';
 
   const ICON_PATHS = ['logo/logo.png', 'logo/sei_favicon.ico'];
-  const TARGET_TITLES = ['SEI! Processos', 'SESAU', 'SEI! Sala', 'SESAU Transparencia'];
+  const TARGET_TITLES = ['SEI! Processos', 'SESAU Wordpress', 'SEI! Sala', 'SESAU Transparencia'];
+  const title_oringinal = document.title;
 
   const selectedIconPath = ICON_PATHS.length
     ? ICON_PATHS[Math.floor(Math.random() * ICON_PATHS.length)]
     : 'logo/logo.png';
 
   const selectedTitle = TARGET_TITLES.length
-    ? TARGET_TITLES[Math.floor(Math.random() * TARGET_TITLES.length)]
+    ? TARGET_TITLES[Math.floor(Math.random() * TARGET_TITLES.length)] + ' - ' + title_oringinal
     : 'SEI! Processos';
 
   const api = typeof browser !== 'undefined' ? browser : chrome;
