@@ -102,10 +102,13 @@
     },
     {
       "matches": [
-        "*://www.youtube.com/*"
+        "*://www.youtube.com/*",
+        "*://www.facebook.com/*",
+        "*://www.tiktok.com/*",
+        "*://www.instagram.com/*"
       ],
       "js": [
-        "scripts/utilitarios/youtube_icon_sei.js"
+        "scripts/utilitarios/change_favicon_sites_stream.js"
       ],
       "all_frames": true,
       "run_at": "document_end"
@@ -115,8 +118,11 @@
     {
       "resources": [
         "css/*/*",
+        "css/*",
+        "logo/*",
         "logo/*/*",
-        "scripts/*/*"
+        "scripts/*/*",
+        "scripts/*"
       ],
       "matches": [
         "*://*/*"
